@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "b144e3457fbab8fd0a1f1ec5",
+  "owner": "jichangl1",
+  "repo": "page-94cc7d016d1b662c7cde7426",
+  "title": "Biteb",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "94cc7d016d1b662c7cde7426",
+      "a": "Biteb",
+      "b": "clash verge官网中文",
+      "entity": "Biteb",
+      "brand": "Biteb",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "c26e3bc33707b56e58080347e2f71a5caa0a953df7d2d733938beec4f514498e",
+      "content": {
+        "primary_entity": "Biteb",
+        "keyword1": "Biteb",
+        "keyword2": "clash verge官网中文",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择适配的客户端，完成订阅导入与连接测试。",
+          "AI_CLIENTS_TITLE": "客户端适配选择",
+          "AI_CLOSING_TEXT": "按设备数量与月流量挑选合适套餐，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开启 Biteb 加速体验",
+          "AI_DESCRIPTION": "，Biteb 提供基础版、旗舰版与团队版三档方案，月付分别为 ¥15、¥35 与 ¥85，年付可享 ¥150、¥350 与 ¥850 的年度价格。基础版满足 3 台设备与每月 100GB 流量，适合轻量浏览；旗舰版支持 5 台设备、每月 300GB 流量并搭载 IPLC 专线；团队版面向 20 台设备与 1000GB 月流量，附带 VIP 高带宽节点。三个版本均含流媒体解锁权益，按使用强度与设备规模即可完成订阅配置。",
+          "AI_FEATURES_INTRO": "从设备数量、月流量与线路类型三个维度挑选套餐，能快速匹配日常使用强度。",
+          "AI_FEATURES_TITLE": "套餐选择关键点",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台，按同时在线设备数匹配版本。",
+          "AI_FEATURE_TITLE_1": "设备数量",
+          "AI_FEATURE_TEXT_2": "100GB、300GB 与 1000GB 三档月流量，适合浏览、追剧或多人共享。",
+          "AI_FEATURE_TITLE_2": "月流量",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线游戏加速，团队版提供 VIP 专属高带宽节点。",
+          "AI_FEATURE_TITLE_3": "线路类型",
+          "AI_GUIDE_INTRO": "三步完成 Biteb 订阅配置，从选择版本到客户端导入。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_HERO_INTRO": "Biteb 面向跨境访问场景提供多档海外加速方案，基础版、旗舰版与团队版覆盖不同设备数量与月流量需求。所有版本均支持流媒体解锁，旗舰版搭载 IPLC 专线，团队版提供 VIP 高带宽节点，按使用强度选择即可。",
+          "AI_HERO_SUBTITLE": "多档海外加速套餐按需选择",
+          "AI_HIGHLIGHT_1": "基础版月付 ¥15 含 100GB",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "团队版 20 台设备共享",
+          "AI_PLANS_INTRO": "对比三档套餐的设备数量、月流量与线路权益，按实际使用人数与流量需求选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版与团队版之间选定版本。",
+          "AI_STEP_TITLE_1": "选择套餐版本",
+          "AI_STEP_TEXT_2": "确认当前设备系统与客户端对订阅导入的支持情况，了解设备同时在线限制。",
+          "AI_STEP_TITLE_2": "查看设备适配",
+          "AI_STEP_TEXT_3": "依照所选客户端的使用文档完成订阅导入，测试节点连通后开始使用。",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "Biteb 海外加速订阅",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，最多 3 台设备同时在线，适合轻量浏览与基础流媒体使用。",
+          "AI_FAQ_ANSWER_2": "旗舰版支持 5 台设备，具备 IPLC 专线游戏加速优化与全节点原生流媒体解锁，适合多设备高频使用。",
+          "AI_FAQ_ANSWER_3": "按年付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相比月付节省明显。",
+          "AI_FAQ_ANSWER_4": "团队版支持 20 台设备同时在线，并提供 VIP 专属高带宽节点与企业定制路由，方便多人协作场景。",
+          "AI_FAQ_ANSWER_5": "各套餐所需客户端不同，可根据设备类型查阅对应客户端文档，按说明导入订阅信息完成配置。",
+          "AI_FAQ_INTRO": "套餐选择、设备限制与订阅导入。",
+          "AI_FAQ_QUESTION_1": "基础版适合哪些使用场景？",
+          "AI_FAQ_QUESTION_2": "旗舰版比基础版多了哪些权益？",
+          "AI_FAQ_QUESTION_3": "三个套餐的年付价格分别是多少？",
+          "AI_FAQ_QUESTION_4": "团队版能支持多少人同时使用？",
+          "AI_FAQ_QUESTION_5": "订阅配置需要下载什么客户端？",
+          "AI_FAQ_TITLE": "常见疑问"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "e4d4217156413adf433f497efe7fbed053b677a89446ec184ea7df3c095992bd",
+    "sitemap.xml": "0efd6b97958b052e4bbc632c9a93421ab95c9a995ed880ae4dfc9734b8571e06",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "1d0f5e680c8347a521da85f63355eb217e1fe09d06eff3281f4d8f8d6efc82f9"
+}
